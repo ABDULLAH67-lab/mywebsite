@@ -1,0 +1,1265 @@
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+/*1st page*/
+
+
+section {
+    background-image: url(header-img.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    width: 100vw;
+}
+
+header {
+    display: flex;
+    border-bottom: 2x solid white;
+}
+
+.logoimg {
+    width: 300px;
+    height: 30px;
+    padding-top: 50px;
+    padding-left: 110px;
+}
+
+ul {
+    padding: 40px;
+    display: flex;
+    gap: 40px;
+    text-decoration: none;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+
+a:hover {
+    text-decoration: none;
+    color: orange;
+}
+
+.mainpg1 {
+    height: 300px;
+    width: 600px;
+    background-color: transparent;
+    padding-top: 120px;
+    padding-left: 120px;
+}
+
+.span1 {
+    font-size: 40px;
+    color: black;
+}
+
+.span2 {
+    font-size: 40px;
+    color: orange;
+}
+
+.span3 {
+    color: black;
+    font-size: 80px;
+}
+
+.span4 {
+    color: orange;
+    font-size: 80px;
+}
+
+.btns {
+    display: flex;
+    gap: 40px;
+}
+
+.btn {
+    width: 150px;
+    height: 50px;
+    margin-left: 130px;
+    margin-top: 0px;
+    margin-bottom: 50px;
+    background-color: orange;
+    color: white;
+    border-radius: 30px;
+    border-color: transparent;
+}
+
+.btn:hover {
+    background-color: white;
+    color: orange;
+}
+
+.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+
+.triangle {
+    width: 0;
+    height: 0;
+    border-left: 20px solid white;
+    border-top: 12px solid transparent;
+    border-bottom: 12px solid transparent;
+}
+
+.circle:hover {
+    background-color: orange;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+    section {
+        background-image: url(header-img.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        border-bottom: 2x solid white;
+    }
+
+    .logoimg {
+        width: 200px;
+        height: 30px;
+        padding-top: 50px;
+        padding-left: 30px;
+    }
+
+    ul {
+        padding: 40px;
+        display: flex;
+        gap: 40px;
+        text-decoration: none;
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: orange;
+    }
+
+    .mainpg1 {
+        height: 300px;
+        width: 600px;
+        background-color: transparent;
+        padding-top: 120px;
+        padding-left: 30px;
+    }
+
+    .span1 {
+        font-size: 40px;
+        color: black;
+        display: none;
+    }
+
+    .span2 {
+        font-size: 20px;
+        color: orange;
+    }
+
+    .span3 {
+        color: black;
+        font-size: 30px;
+    }
+
+    .span4 {
+        color: orange;
+        font-size: 30px;
+    }
+
+    .p1 {
+        margin-right: 300px;
+    }
+
+    .btns {
+        display: flex;
+        gap: 40px;
+    }
+
+    .btn {
+        width: 150px;
+        height: 50px;
+        margin-left: 60px;
+        margin-top: -150px;
+        margin-bottom: 50px;
+        background-color: orange;
+        color: white;
+        border-radius: 30px;
+        border-color: transparent;
+    }
+
+    .btn:hover {
+        background-color: white;
+        color: orange;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        margin-top: -150px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .triangle {
+        width: 0;
+        height: 0;
+        border-left: 20px solid white;
+        border-top: 12px solid transparent;
+        border-bottom: 12px solid transparent;
+    }
+
+    .circle:hover {
+        background-color: orange;
+    }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 601px) and (max-width:767px) {
+    section {
+        background-image: url(header-img.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        border-bottom: 2x solid white;
+    }
+
+    .logoimg {
+        width: 200px;
+        height: 30px;
+        padding-top: 50px;
+        padding-left: 60px;
+    }
+
+    ul {
+        padding: 40px;
+        display: flex;
+        gap: 40px;
+        text-decoration: none;
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: orange;
+    }
+
+    .mainpg1 {
+        height: 300px;
+        width: 600px;
+        background-color: transparent;
+        padding-top: 120px;
+        padding-left: 60px;
+    }
+
+    .span1 {
+        font-size: 40px;
+        color: black;
+        display: none;
+    }
+
+    .span2 {
+        font-size: 15px;
+        color: orange;
+    }
+
+    .span3 {
+        color: black;
+        font-size: 30px;
+    }
+
+    .span4 {
+        color: orange;
+        font-size: 30px;
+    }
+
+    .p1 {
+        margin-right: 230px;
+        font-size: 15px;
+    }
+
+    .btns {
+        display: flex;
+        gap: 40px;
+    }
+
+    .btn {
+        width: 150px;
+        height: 50px;
+        margin-left: 60px;
+        margin-top: -130px;
+        margin-bottom: 50px;
+        background-color: orange;
+        color: white;
+        border-radius: 30px;
+        border-color: transparent;
+    }
+
+    .btn:hover {
+        background-color: white;
+        color: orange;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        margin-top: -130px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .triangle {
+        width: 0;
+        height: 0;
+        border-left: 20px solid white;
+        border-top: 12px solid transparent;
+        border-bottom: 12px solid transparent;
+    }
+
+    .circle:hover {
+        background-color: orange;
+    }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:991px) {
+    section {
+        background-image: url(header-img.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        border-bottom: 2x solid white;
+    }
+
+    .logoimg {
+        width: 300px;
+        height: 30px;
+        padding-top: 50px;
+        padding-left: 60px;
+    }
+
+    ul {
+        padding: 40px;
+        display: flex;
+        gap: 40px;
+        text-decoration: none;
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: orange;
+    }
+
+    .mainpg1 {
+        height: 300px;
+        width: 600px;
+        background-color: transparent;
+        padding-top: 120px;
+        padding-left: 60px;
+    }
+
+    .span1 {
+        font-size: 40px;
+        color: black;
+        display: none;
+    }
+
+    .span2 {
+        font-size: 30px;
+        color: orange;
+    }
+
+    .span3 {
+        color: black;
+        font-size: 50px;
+    }
+
+    .span4 {
+        color: orange;
+        font-size: 50px;
+    }
+
+    .p1 {
+        margin-right: 100px;
+    }
+
+    .btns {
+        display: flex;
+        gap: 40px;
+    }
+
+    .btn {
+        width: 150px;
+        height: 50px;
+        margin-left: 60px;
+        margin-top: -150px;
+        margin-bottom: 50px;
+        background-color: orange;
+        color: white;
+        border-radius: 30px;
+        border-color: transparent;
+    }
+
+    .btn:hover {
+        background-color: white;
+        color: orange;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        margin-top: -150px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .triangle {
+        width: 0;
+        height: 0;
+        border-left: 20px solid white;
+        border-top: 12px solid transparent;
+        border-bottom: 12px solid transparent;
+    }
+
+    .circle:hover {
+        background-color: orange;
+    }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) and (max-width:1199px) {
+    section {
+        background-image: url(header-img.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        border-bottom: 2x solid white;
+    }
+
+    .logoimg {
+        width: 300px;
+        height: 30px;
+        padding-top: 50px;
+        padding-left: 60px;
+    }
+
+    ul {
+        padding: 40px;
+        display: flex;
+        gap: 40px;
+        text-decoration: none;
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: orange;
+    }
+
+    .mainpg1 {
+        height: 300px;
+        width: 600px;
+        background-color: transparent;
+        padding-top: 120px;
+        padding-left: 60px;
+    }
+
+    .span1 {
+        font-size: 40px;
+        color: black;
+    }
+
+    .span2 {
+        font-size: 40px;
+        color: orange;
+    }
+
+    .span3 {
+        color: black;
+        font-size: 80px;
+    }
+
+    .span4 {
+        color: orange;
+        font-size: 80px;
+    }
+
+    .btns {
+        display: flex;
+        gap: 40px;
+    }
+
+    .btn {
+        width: 150px;
+        height: 50px;
+        margin-left: 60px;
+        margin-top: -70px;
+        margin-bottom: 50px;
+        background-color: orange;
+        color: white;
+        border-radius: 30px;
+        border-color: transparent;
+    }
+
+    .btn:hover {
+        background-color: white;
+        color: orange;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        margin-top: -70px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .triangle {
+        width: 0;
+        height: 0;
+        border-left: 20px solid white;
+        border-top: 12px solid transparent;
+        border-bottom: 12px solid transparent;
+    }
+
+    .circle:hover {
+        background-color: orange;
+    }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) {
+    section {
+        background-image: url(header-img.jpg);
+        background-repeat: no-repeat;
+        background-size: cover;
+        background-position: center;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        border-bottom: 2x solid white;
+    }
+
+    .logoimg {
+        width: 300px;
+        height: 30px;
+        padding-top: 50px;
+        padding-left: 110px;
+    }
+
+    ul {
+        padding: 40px;
+        display: flex;
+        gap: 40px;
+        text-decoration: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: rgb(0, 0, 0);
+    }
+
+    a:hover {
+        text-decoration: none;
+        color: orange;
+    }
+
+    .mainpg1 {
+        height: 300px;
+        width: 600px;
+        background-color: transparent;
+        padding-top: 120px;
+        padding-left: 120px;
+    }
+
+    .span1 {
+        font-size: 40px;
+        color: black;
+    }
+
+    .span2 {
+        font-size: 40px;
+        color: orange;
+    }
+
+    .span3 {
+        color: black;
+        font-size: 80px;
+    }
+
+    .span4 {
+        color: orange;
+        font-size: 80px;
+    }
+
+    .btns {
+        display: flex;
+        gap: 40px;
+    }
+
+    .btn {
+        width: 150px;
+        height: 50px;
+        margin-left: 130px;
+        margin-top: 0px;
+        margin-bottom: 50px;
+        background-color: orange;
+        color: white;
+        border-radius: 30px;
+        border-color: transparent;
+    }
+
+    .btn:hover {
+        background-color: white;
+        color: orange;
+    }
+
+    .circle {
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        background-color: black;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+    }
+
+    .triangle {
+        width: 0;
+        height: 0;
+        border-left: 20px solid white;
+        border-top: 12px solid transparent;
+        border-bottom: 12px solid transparent;
+    }
+
+    .circle:hover {
+        background-color: orange;
+    }
+}
+
+/*1st page*/
+
+
+/*2nd page*/
+
+
+.mainbox {
+    background-color: rgb(251, 252, 252);
+    margin-top: -50px;
+    margin-left: 160px;
+    margin-right: 160px;
+    border-radius: 70px;
+    height: 2000px;
+    width: 93%;
+    filter: drop-shadow(0px 0px 10px rgb(56, 54, 54));
+}
+
+.headerbox {
+    margin: 20px;
+    margin-left: 130px;
+}
+
+.mainimgbox {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+}
+
+.imgsbox {
+    margin: 20px;
+    display: flex;
+    height: 300px;
+    width: 300px;
+    gap: 20px;
+}
+
+.bottombox {
+    display: none;
+    width: 200px;
+    height: 100px;
+    margin-top: 200px;
+    margin-left: -320px;
+    padding-left: 100px;
+    align-content: center;
+    background-color: rgb(253, 252, 252);
+}
+
+.imgsbox:hover .bottombox {
+    display: block;
+}
+
+.imgsbox1 {
+    margin: 20px;
+    display: flex;
+    height: 300px;
+    width: 300px;
+    gap: 20px;
+}
+
+.bottombox1 {
+    display: none;
+    width: 200px;
+    height: 100px;
+    margin-top: 200px;
+    margin-left: -320px;
+    padding-left: 100px;
+    align-content: center;
+    background-color: rgb(248, 247, 247);
+}
+
+.imgsbox1:hover .bottombox1 {
+    display: block;
+}
+
+.imgsbox2 {
+    margin: 20px;
+    display: flex;
+    height: 300px;
+    width: 300px;
+    gap: 20px;
+}
+
+
+.bottombox2 {
+    display: none;
+    width: 200px;
+    height: 100px;
+    margin-top: 200px;
+    margin-left: -320px;
+    padding-left: 100px;
+    align-content: center;
+    background-color: rgb(253, 253, 253);
+}
+
+.imgsbox2:hover .bottombox2 {
+    display: block;
+}
+
+/* Extra small devices (phones, 600px and down) */
+@media only screen and (max-width: 600px) {
+
+    .mainbox {
+        background-color: rgb(251, 252, 252);
+        margin: 25px;
+        margin-top: -50px;
+        border-radius: 70px;
+        height: 10000px;
+        width: 93%;
+        filter: drop-shadow(0px 0px 10px rgb(56, 54, 54));
+    }
+
+    .headerbox {
+        margin: 0px;
+        margin-left: 10%;
+        display: block;
+        display: inline;
+    }
+
+    .mainimgbox {
+        display: inline;
+    }
+
+    .imgsbox {
+        margin: 7%;
+        display: flex;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 252, 252);
+    }
+
+    .imgsbox:hover .bottombox {
+        display: block;
+    }
+
+    .imgsbox1 {
+        margin: 7%;
+        display: flex;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox1 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(248, 247, 247);
+    }
+
+    .imgsbox1:hover .bottombox1 {
+        display: block;
+    }
+
+    .imgsbox2 {
+        margin: 7%;
+        display: flex;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+
+    .bottombox2 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 253, 253);
+    }
+
+    .imgsbox2:hover .bottombox2 {
+        display: block;
+    }
+}
+
+/* Small devices (portrait tablets and large phones, 600px and up) */
+@media only screen and (min-width: 601px) and (max-width:767px) { 
+    .mainbox {
+        background-color: rgb(251, 252, 252);
+        margin: 25px;
+        margin-top: -50px;
+        border-radius: 70px;
+        height: 10000px;
+        width: 93%;
+        filter: drop-shadow(0px 0px 10px rgb(56, 54, 54));
+    }
+
+    .headerbox {
+        margin: 0px;
+        margin-left: 10%;
+        display: block;
+        display: inline;
+    }
+
+    .mainimgbox {
+        display: inline;
+    }
+
+    .imgsbox {
+        margin: 20%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 252, 252);
+    }
+
+    .imgsbox:hover .bottombox {
+        display: block;
+    }
+
+    .imgsbox1 {
+        margin: 20%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox1 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(248, 247, 247);
+    }
+
+    .imgsbox1:hover .bottombox1 {
+        display: block;
+    }
+
+    .imgsbox2 {
+        margin: 20%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+
+    .bottombox2 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 253, 253);
+    }
+
+    .imgsbox2:hover .bottombox2 {
+        display: block;
+    }
+}
+
+/* Medium devices (landscape tablets, 768px and up) */
+@media only screen and (min-width: 768px) and (max-width:991px) {
+    .mainbox {
+        background-color: rgb(251, 252, 252);
+        margin: 25px;
+        margin-top: -50px;
+        border-radius: 70px;
+        height: 10000px;
+        width: 93%;
+        filter: drop-shadow(0px 0px 10px rgb(56, 54, 54));
+    }
+
+    .headerbox {
+        margin: 0px;
+        margin-left: 10px;
+        display: block;
+        display: flex;
+    }
+
+    .mainimgbox {
+        display: grid;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .imgsbox {
+        margin: 15%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 252, 252);
+    }
+
+    .imgsbox:hover .bottombox {
+        display: block;
+    }
+
+    .imgsbox1 {
+        margin: 15%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox1 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(248, 247, 247);
+    }
+
+    .imgsbox1:hover .bottombox1 {
+        display: block;
+    }
+
+    .imgsbox2 {
+        margin: 15%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+
+    .bottombox2 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 253, 253);
+    }
+
+    .imgsbox2:hover .bottombox2 {
+        display: block;
+    }
+}
+
+/* Large devices (laptops/desktops, 992px and up) */
+@media only screen and (min-width: 992px) and (max-width:1199px) { 
+    .mainbox {
+        background-color: rgb(251, 252, 252);
+        margin: 25px;
+        margin-top: -50px;
+        border-radius: 70px;
+        height: 10000px;
+        width: 95%;
+        filter: drop-shadow(0px 0px 10px rgb(56, 54, 54));
+    }
+
+    .headerbox {
+        margin-left: 20%;
+        display: block;
+        display: flex;
+    }
+
+    .mainimgbox {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .imgsbox {
+        margin: 10%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 252, 252);
+    }
+
+    .imgsbox:hover .bottombox {
+        display: block;
+    }
+
+    .imgsbox1 {
+        margin: 10%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox1 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(248, 247, 247);
+    }
+
+    .imgsbox1:hover .bottombox1 {
+        display: block;
+    }
+
+    .imgsbox2 {
+        margin: 10%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+
+    .bottombox2 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 253, 253);
+    }
+
+    .imgsbox2:hover .bottombox2 {
+        display: block;
+    }
+}
+
+/* Extra large devices (large laptops and desktops, 1200px and up) */
+@media only screen and (min-width: 1200px) { 
+    .mainbox {
+        background-color: rgb(251, 252, 252);
+        margin: 25px;
+        margin-top: -50px;
+        border-radius: 70px;
+        height: 10000px;
+        width: 95%;
+        filter: drop-shadow(0px 0px 10px rgb(56, 54, 54));
+    }
+
+    .headerbox {
+        align-self: center;
+        margin-left: 20%;
+        display: block;
+        display: flex;
+    }
+
+    .mainimgbox {
+        display: grid;
+        grid-template-columns: repeat(3,1fr);
+    }
+
+    .imgsbox {
+        margin: 10%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 252, 252);
+    }
+
+    .imgsbox:hover .bottombox {
+        display: block;
+    }
+
+    .imgsbox1 {
+        margin: 10%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+    .bottombox1 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(248, 247, 247);
+    }
+
+    .imgsbox1:hover .bottombox1 {
+        display: block;
+    }
+
+    .imgsbox2 {
+        margin: 10%;
+        height: 300px;
+        width: 300px;
+        gap: 20px;
+    }
+
+
+    .bottombox2 {
+        display: none;
+        width: 200px;
+        height: 100px;
+        margin-top: 200px;
+        margin-left: -320px;
+        padding-left: 100px;
+        align-content: center;
+        background-color: rgb(253, 253, 253);
+    }
+
+    .imgsbox2:hover .bottombox2 {
+        display: block;
+    }
+}
